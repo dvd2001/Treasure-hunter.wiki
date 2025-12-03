@@ -11,8 +11,9 @@ A játék betöltésekor egy kezdő képernyő fogad minket, ahol el lehet majd 
 - Sprite-ok:
   - háttér
   - szörnyek
-  - akadályok
+  - akadály
   - kincsesláda
+  - labirintus fal
 - Spritesheet-ek:
   - kincsvadász
 - Hangok:
